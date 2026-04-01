@@ -1,0 +1,50 @@
+{
+    "greeting": [
+        "hi", "hello", "hey", "good morning", "good evening", "howdy", "start"
+    ],
+    "find_restaurant_by_location": [
+        "show restaurants in bangalore",
+        "available restaurants in pune",
+        "find me food in mumbai",
+        "restaurants nearby in delhi",
+        "where can i eat in bangalore",
+        "places to eat in delhi"
+    ],
+    "find_restaurant_by_cuisine": [
+        "i want indian food",
+        "show me chinese restaurants",
+        "italian cuisine",
+        "japanese food",
+        "burger places",
+        "i am craving american food"
+    ],
+    "get_price": [
+        "what is the price of pizza?",
+        "how much is a burger?",
+        "cost of biryani",
+        "price of french fries",
+        "tell me the price for noodles",
+        "how much for butter chicken"
+    ],
+    "get_delivery_info": [
+        "delivery time for biryani house",
+        "how long will it take for dominos?",
+        "delivery charges for pizza paradise",
+        "what is the delivery time?",
+        "how fast can sushi master deliver?"
+    ],
+    "get_offers": [
+        "which restaurants offer discounts?",
+        "any ongoing deals?",
+        "show me offers",
+        "combo deals",
+        "discount available?",
+        "are there any special offers"
+    ],
+    "get_menu": [
+        "what is on the menu for biryani house?",
+        "menu of pizza paradise",
+        "what does sushi master serve?",
+        "show me the menu for wok this way"
+    ]
+}
